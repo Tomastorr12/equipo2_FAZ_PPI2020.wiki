@@ -16,4 +16,5 @@
 <p> .</P>
 
 ## Descripción del problema
-<p>. </p>
+<p>Para las poblaciones ciegas y sordo-mudas, ha sido un limitante el hecho de tener una de esas <br> discapacidades para comunicarse, ya que no todos los ciudadanos están informados del modo <br> de interactuar de estos. Por lo que la comunicación es indispensable para nuestro modo de vida <br> y que es urgente la solidaridad frente a la situación de estas personas, es necesaria la  adquisición  de conocimiento respecto a la forma de comunicarse de estas poblaciones.
+                    </p>   
