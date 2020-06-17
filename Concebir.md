@@ -40,5 +40,4 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
 ![](https://1.bp.blogspot.com/-FNcQwW3rg_o/Xulcm-fDOMI/AAAAAAAAAFc/ITbucLnLTyQqneyvrH7szCCBxaFnrR2kACK4BGAsYHg/s320/sordo.png)
 
 ## Tablero de vision del producto
-![](https://1.bp.blogspot.com/-tVCSqZOUsk8/XumEUCEP98I/AAAAAAAAADA/zGE5n3o3sCUZpyvbnArdUv5UQyl3bS6cwCK4BGAsYHg/w704-h781/Capture.PNG)
-
+![](https://1.bp.blogspot.com/-2F1bB8SLZZU/XumFWRP4V2I/AAAAAAAAADo/bAgkh804LeEdKaPqbdR74A0yhWNAPjBAQCK4BGAsYHg/s714/Capture.PNG)
