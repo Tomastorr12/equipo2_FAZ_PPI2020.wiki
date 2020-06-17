@@ -5,10 +5,10 @@
 <p>Esta aplicación móvil contará una opción de lenguaje de señas,  en la cual las personas sin ninguna discapacidad lo podrán aprenderfácilmente.</p>
 
 ## Autores
+* Bryan Barrientos Caro
+* Luisa Fernanda Mosquera Alvarez
+* Tomas Torres Zuleta
+* Mariana Ochoa Fernandez
 
 
-![](https://1.bp.blogspot.com/-oTOagh0qpqE/XulcmjMgnUI/AAAAAAAAAFU/mNBTPB54vugyBqblurfbrWz7kkSreCdAgCK4BGAsYHg/s320/comun.png)
 
-![](https://1.bp.blogspot.com/-p6hPfWFARnY/Xulcm1j-5XI/AAAAAAAAAFY/LKmgqZr_wtQZT1YowCs631X4zPXoREupACK4BGAsYHg/s320/ciego.png)
-
-![](https://1.bp.blogspot.com/-FNcQwW3rg_o/Xulcm-fDOMI/AAAAAAAAAFc/ITbucLnLTyQqneyvrH7szCCBxaFnrR2kACK4BGAsYHg/s320/sordo.png)
