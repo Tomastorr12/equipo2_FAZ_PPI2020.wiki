@@ -5,7 +5,7 @@
 <p>Esta aplicación móvil contará una opción de lenguaje de señas,  en la cual las personas sin ninguna discapacidad lo podrán aprenderfácilmente.</p>
 
 ## Autores
-![](https://1.bp.blogspot.com/-Q6xgS_FSVO0/XulcmQ5iJrI/AAAAAAAAAFQ/YCR8pQdFBWk71osuSs8NbpDZoxxGkd9CQCK4BGAsYHg/s320/admi.png)
+
 
 ![](https://1.bp.blogspot.com/-oTOagh0qpqE/XulcmjMgnUI/AAAAAAAAAFU/mNBTPB54vugyBqblurfbrWz7kkSreCdAgCK4BGAsYHg/s320/comun.png)
 
