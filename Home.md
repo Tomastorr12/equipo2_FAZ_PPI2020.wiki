@@ -7,7 +7,7 @@
 ## Autores
 ![](https://1.bp.blogspot.com/-Q6xgS_FSVO0/XulcmQ5iJrI/AAAAAAAAAFQ/YCR8pQdFBWk71osuSs8NbpDZoxxGkd9CQCK4BGAsYHg/s320/admi.png)
 
-https://www.blogger.com/blog/post/edit/3641495392194641975/8584059300216995609#
+https://1.bp.blogspot.com/-oTOagh0qpqE/XulcmjMgnUI/AAAAAAAAAFU/mNBTPB54vugyBqblurfbrWz7kkSreCdAgCK4BGAsYHg/s320/comun.png
 
 https://1.bp.blogspot.com/-p6hPfWFARnY/Xulcm1j-5XI/AAAAAAAAAFY/LKmgqZr_wtQZT1YowCs631X4zPXoREupACK4BGAsYHg/s320/ciego.png
 
