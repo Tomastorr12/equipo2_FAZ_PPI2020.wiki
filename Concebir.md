@@ -35,9 +35,9 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
 </p>
 
 ## Identificacion de los interesados
-https://1.bp.blogspot.com/-Q6xgS_FSVO0/XulcmQ5iJrI/AAAAAAAAAFQ/YCR8pQdFBWk71osuSs8NbpDZoxxGkd9CQCK4BGAsYHg/w470-h500/admi.png
-https://1.bp.blogspot.com/-oTOagh0qpqE/XulcmjMgnUI/AAAAAAAAAFU/mNBTPB54vugyBqblurfbrWz7kkSreCdAgCK4BGAsYHg/w469-h500/comun.png
-https://1.bp.blogspot.com/-p6hPfWFARnY/Xulcm1j-5XI/AAAAAAAAAFY/LKmgqZr_wtQZT1YowCs631X4zPXoREupACK4BGAsYHg/w500-h500/ciego.png
-https://1.bp.blogspot.com/-FNcQwW3rg_o/Xulcm-fDOMI/AAAAAAAAAFc/ITbucLnLTyQqneyvrH7szCCBxaFnrR2kACK4BGAsYHg/w474-h500/sordo.png
+![](https://1.bp.blogspot.com/-Q6xgS_FSVO0/XulcmQ5iJrI/AAAAAAAAAFQ/YCR8pQdFBWk71osuSs8NbpDZoxxGkd9CQCK4BGAsYHg/w470-h500/admi.png)
+![](https://1.bp.blogspot.com/-oTOagh0qpqE/XulcmjMgnUI/AAAAAAAAAFU/mNBTPB54vugyBqblurfbrWz7kkSreCdAgCK4BGAsYHg/w469-h500/comun.png)
+![](https://1.bp.blogspot.com/-p6hPfWFARnY/Xulcm1j-5XI/AAAAAAAAAFY/LKmgqZr_wtQZT1YowCs631X4zPXoREupACK4BGAsYHg/w500-h500/ciego.png)
+![](https://1.bp.blogspot.com/-FNcQwW3rg_o/Xulcm-fDOMI/AAAAAAAAAFc/ITbucLnLTyQqneyvrH7szCCBxaFnrR2kACK4BGAsYHg/w474-h500/sordo.png)
 ## Tablero de vision del producto
 ![](https://1.bp.blogspot.com/-2F1bB8SLZZU/XumFWRP4V2I/AAAAAAAAADo/bAgkh804LeEdKaPqbdR74A0yhWNAPjBAQCK4BGAsYHg/s714/Capture.PNG)
