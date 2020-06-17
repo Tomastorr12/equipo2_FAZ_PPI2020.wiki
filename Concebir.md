@@ -2,6 +2,9 @@
 ## Diagrama espina de pescado 
 ![](https://1.bp.blogspot.com/-8_u3G8GnKBM/XulZlBFV4UI/AAAAAAAAADQ/WTdHh735Ko8phFblWd9hmD3kyuLC7QA7gCK4BGAsYHg/w625-h350/WhatsApp%2BImage%2B2020-06-16%2Bat%2B6.20.42%2BPM.jpeg)
 ## Misión y Visión
+## misión 
+En dos+1 nos apasionamos por ofrecer una buena comunicación entre personas con discapacidades comunicativas y personas del común, a través de una aplicación móvil que facilita la comunicación por medio de chats entre estas personas. La aplicación tendrá una interfaz para cada tipo de población según su necesidad, para las personas sordo mudas será un chat en el cual todo lo que la persona escriba se reproducirá por audios , en la interfaz de la persona ciega todo lo que se diga por audios se escribira. 
+La aplicación también contará con la función de enseñanza de lenguaje de señas mediante tips
 <p> .</p>## ## 
 
 ## Alcance
