@@ -3,11 +3,11 @@
 ![](https://1.bp.blogspot.com/-A00hIQuqHeo/XvKxvooWasI/AAAAAAAAAEI/5sJQO7v1M0gvnlV9bxhd29PVnHICf_BhwCK4BGAsYHg/w625-h326/WhatsApp%2BImage%2B2020-06-23%2Bat%2B8.10.39%2BPM.jpeg)
 ## Misión y Visión
 ### Misión 
-En dos+1 nos apasionamos por ofrecer una buena comunicación entre personas con discapacidades comunicativas y personas del común, a través de una aplicación móvil que facilita la comunicación por medio de chats entre estas personas. La aplicación tendrá una interfaz para cada tipo de población según su necesidad, para las personas sordo mudas será un chat en el cual todo lo que la persona escriba se reproducirá por audios , en la interfaz de la persona ciega todo lo que se diga por audios se escribira. 
+En dos+1 nos apasionamos por ofrecer una buena comunicación entre personas con discapacidades comunicativas y personas del común, a través de una aplicación móvil que facilita la comunicación por medio de chats entre estas personas. La aplicación tendrá una interfaz para cada tipo de población según su necesidad, para las personas sordo mudas será un chat en el cual todo lo que la persona escriba se reproducirá por audios , en la interfaz de la persona ciega todo lo que se diga por audios se escribirá. 
 
-### Vision
+### Visión
 <p> 
-Es un servicio para personas con dificultades comunicativas como lo son las personas ciegas y sordomudas y a su vez con personas del comun que deseen comunicarse entre ellas para así entablar una comunicacion sin necesidad de tener algun conocimiento previo del tipo de lenguaje por el cual la otra persona se este comunicando, se llama Dos + 1, y es una aplicacion web que permitira la comunicacion entre personas con discapacidades comunicativas y personas del comun por medio de un novedoso sistema en la que la persona escogera el tipo de comunidad a la que pertenece y dependiendo de cual sea su seleccion, el sistema reproducirá por audio todo lo que la persona escriba o escribira todo lo que la persona haya dicho por medio del microfono de su celular, adémas, la aplicacion contara con una opcion de lenguaje de señas para las personas sin discapacidades que deseen aprender lenguaje de señas.
+Es un servicio para personas con dificultades comunicativas como lo son las personas ciegas y sordomudas y a su vez con personas del comun que deseen comunicarse entre ellas para así entablar una comunicación sin necesidad de tener algún conocimiento previo del tipo de lenguaje por el cual la otra persona se este comunicando, se llama Dos + 1, y es una aplicación web que permitirá la comunicación entre personas con discapacidades comunicativas y personas del común por medio de un novedoso sistema en la que la persona escogerá el tipo de comunidad a la que pertenece y dependiendo de cual sea su selección, el sistema reproducirá por audio todo lo que la persona escriba o escribirá todo lo que la persona haya dicho por medio del microfono de su celular, ademas, la aplicación contara con una opción de lenguaje de señas para las personas sin discapacidades que deseen aprender lenguaje de señas.
 </p>
 
 ## Alcance
@@ -35,7 +35,7 @@ Llevarlo al diseño final de la aplicación.
 <p>Para las poblaciones ciegas y sordo-mudas, ha sido un limitante el hecho de tener una de esas <br> discapacidades para comunicarse, ya que no todos los ciudadanos están informados del modo <br> de interactuar de estos. Por lo que la comunicación es indispensable para nuestro modo de vida <br> y que es urgente la solidaridad frente a la situación de estas personas, es necesaria la  adquisición  de conocimiento respecto a la forma de comunicarse de estas poblaciones.
                     </p>   
 
-## Declaracion de la situacion del problema
+## Declaración de la situación del problema
 <p> Según el Instituto Nacional para Sordos (INSOR) en Colombia el 1,02 por ciento de la población es sordomuda, además de esto, hay cerca de 1,14 millones de personas con discapacidad visual.
 Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no todos los ciudadanos están informados del modo de interactuar con estos. Sin omitir el hecho de que la comunicación es indispensable para nuestra vida tal y como la conocemos  es necesaria la solidaridad para-con estas personas y crear nuevas estrategias que sean adsequibles para cualquier individuo con el fin de  facilitar la comunicación para cualquier ciudadano
 </p>
