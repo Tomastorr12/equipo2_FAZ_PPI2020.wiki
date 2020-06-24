@@ -48,14 +48,9 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
 ## Tablero de vision del producto
 <table>
         <tr>
-            <td><h2>Vision</h2>
-                <br>
-                <br>
+            <td colspan=4><h2>Vision</h2>
                 Es un servicio para personas con dificultades comunicativas como lo son las personas ciegas y sordomudas y a su vez con personas del comun que deseen comunicarse entre ellas para así entablar una comunicacion sin necesidad de tener algun conocimiento previo del tipo de lenguaje por el cual la otra persona se este comunicando, se llama Dos + 1, y es una aplicacion web que permitira la comunicacion entre personas con discapacidades comunicativas y personas del comun por medio de un novedoso sistema en la que la persona escogera el tipo de comunidad a la que pertenece y dependiendo de cual sea su seleccion, el sistema reproducirá por audio todo lo que la persona escriba o escribira todo lo que la persona haya dicho por medio del microfono de su celular, adémas, la aplicacion contara con una opcion de lenguaje de señas para las personas sin discapacidades que deseen aprender lenguaje de señas.
             </td>
-            <td></td>
-            <td></td>
-            <td></td>
         </tr>
             <tr>
                 <td><h2>Interesados</h2>
@@ -92,6 +87,4 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
                 <br>
                 Ampliar los conocimientos linguisticos de las personas siin discapacidades comunicativas</td>
             </tr>
-            
-        
     </table>
