@@ -7,7 +7,7 @@ En dos+1 nos apasionamos por ofrecer una buena comunicación entre personas con 
 
 ### Vision
 <p> 
-Es un servicio para personas con dificultades comunicativas como lo son las eprsonas ciegas y sordomudas y a su vez con personas del comun que deseen comunicarse entre ellas para así entablar una comunicacion sin necesidad de tener algun conocimiento previo del tipo de lenguaje por el cual la otra persona se este comunicando, se llama Dos + 1, y es una aplicacion web que permitira la comunicacion entre personas con discapacidades comunicativas y personas del comun por medio de un novedoso sistema en la que la persona escogera el tipo de comunidad a la que pertenece y dependiendo de cual sea su seleccion, el sistema reproducirá por audio todo lo que la persona escriba o escribira todo lo que la persona haya dicho por medio del microfono de su celular, adémas, la aplicacion contara con una opcion de lenguaje de señas para las personas sin discapacidades que deseen aprender lenguaje de señas.
+Es un servicio para personas con dificultades comunicativas como lo son las personas ciegas y sordomudas y a su vez con personas del comun que deseen comunicarse entre ellas para así entablar una comunicacion sin necesidad de tener algun conocimiento previo del tipo de lenguaje por el cual la otra persona se este comunicando, se llama Dos + 1, y es una aplicacion web que permitira la comunicacion entre personas con discapacidades comunicativas y personas del comun por medio de un novedoso sistema en la que la persona escogera el tipo de comunidad a la que pertenece y dependiendo de cual sea su seleccion, el sistema reproducirá por audio todo lo que la persona escriba o escribira todo lo que la persona haya dicho por medio del microfono de su celular, adémas, la aplicacion contara con una opcion de lenguaje de señas para las personas sin discapacidades que deseen aprender lenguaje de señas.
 </p>
 
 ## Alcance
@@ -46,4 +46,52 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
 ![](https://1.bp.blogspot.com/-p6hPfWFARnY/Xulcm1j-5XI/AAAAAAAAAFY/LKmgqZr_wtQZT1YowCs631X4zPXoREupACK4BGAsYHg/w500-h500/ciego.png)
 ![](https://1.bp.blogspot.com/-FNcQwW3rg_o/Xulcm-fDOMI/AAAAAAAAAFc/ITbucLnLTyQqneyvrH7szCCBxaFnrR2kACK4BGAsYHg/w474-h500/sordo.png)
 ## Tablero de vision del producto
-![](https://1.bp.blogspot.com/-2F1bB8SLZZU/XumFWRP4V2I/AAAAAAAAADo/bAgkh804LeEdKaPqbdR74A0yhWNAPjBAQCK4BGAsYHg/s714/Capture.PNG)
+<table>
+        <tr>
+            <td><h2>Vision</h2>
+                <br>
+                <br>
+                Es un servicio para personas con dificultades comunicativas como lo son las personas ciegas y sordomudas y a su vez con personas del comun que deseen comunicarse entre ellas para así entablar una comunicacion sin necesidad de tener algun conocimiento previo del tipo de lenguaje por el cual la otra persona se este comunicando, se llama Dos + 1, y es una aplicacion web que permitira la comunicacion entre personas con discapacidades comunicativas y personas del comun por medio de un novedoso sistema en la que la persona escogera el tipo de comunidad a la que pertenece y dependiendo de cual sea su seleccion, el sistema reproducirá por audio todo lo que la persona escriba o escribira todo lo que la persona haya dicho por medio del microfono de su celular, adémas, la aplicacion contara con una opcion de lenguaje de señas para las personas sin discapacidades que deseen aprender lenguaje de señas.
+            </td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+            <tr>
+                <td><h2>Interesados</h2>
+                <br>
+                <br>
+                <b>Personas ciegas</b> 
+                <br> usuario a quien le interesa comunicarce con un sordomudo o una persona sin discapacidades comunicativas 
+                <br>  
+                <b>Personas sordas</b>
+                <br> 
+                Usuario a quien le interesa comunicarse con un ciego o una persona sin discapacidades comunicativas
+                </td>
+                <td><h2> Necesidades</h2>
+                <br>
+                <br>
+                ser un puente comunicativo entre personas ciegas, sordomudas y personas del comun
+                <br>
+                Enseñar apropiadamente el lenguaje de señas a personas que no sufren ningun tipo de discapacidad</td>
+                <td><h2>Caracteristicas del producto</h2>
+                <br>
+                <br>
+                Permitir que un usuario ciego se comunique con otra persona escribiendo todo lo que el hable
+                <br>
+                Permitirque un usuario sordomudo se comunique con otra persona reproduciendo por audio todo lo que el escriba
+                <br>
+                Permitir a un Usuario sin discapacidades escoger entre que interfaz utilizar para comunicarse con una persona del comun
+                <br>
+                enseñar lenguaje de señas a un usuario sin discapacidades
+                </td>
+                <td><h2>Beneficios</h2>
+                <br>
+                <br>
+                Facilita la comunicacion entre personas con discapacidades comunicativas y personas del comun 
+                <br>
+                Ampliar los conocimientos linguisticos de las personas siin discapacidades comunicativas</td>
+            </tr>
+            
+        
+    </table>
