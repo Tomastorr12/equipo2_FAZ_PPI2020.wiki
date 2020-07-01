@@ -71,13 +71,16 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
                 <br>
                 ser un puente comunicativo entre personas ciegas, sordomudas y personas del comun
                 <br>
+                <br>
                 Enseñar apropiadamente el lenguaje de señas a personas que no sufren ningun tipo de discapacidad</td>
                 <td><h2>Caracteristicas del producto</h2>
                 <br>
                 <br>
                 Permitir que un usuario ciego se comunique con otra persona escribiendo todo lo que el hable
                 <br>
+                <br>
                 Permitirque un usuario sordomudo se comunique con otra persona reproduciendo por audio todo lo que el escriba
+                <br>
                 <br>
                 Permitir a un Usuario sin discapacidades escoger entre que interfaz utilizar para comunicarse con una persona del comun
                 <br>
