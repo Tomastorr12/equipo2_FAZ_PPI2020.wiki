@@ -41,10 +41,13 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
 </p>
 
 ## Identificación de los interesados
-![](https://1.bp.blogspot.com/-cCDIbhRdibM/XvK8fubTpkI/AAAAAAAAAGc/Oq8QbdOV_nwfiHnoDu9iovYkWo26SimVACK4BGAsYHg/w470-h500/admi.png)
-![](https://1.bp.blogspot.com/-oTOagh0qpqE/XulcmjMgnUI/AAAAAAAAAFU/mNBTPB54vugyBqblurfbrWz7kkSreCdAgCK4BGAsYHg/w469-h500/comun.png)
-![](https://1.bp.blogspot.com/-p6hPfWFARnY/Xulcm1j-5XI/AAAAAAAAAFY/LKmgqZr_wtQZT1YowCs631X4zPXoREupACK4BGAsYHg/w500-h500/ciego.png)
-![](https://1.bp.blogspot.com/-FNcQwW3rg_o/Xulcm-fDOMI/AAAAAAAAAFc/ITbucLnLTyQqneyvrH7szCCBxaFnrR2kACK4BGAsYHg/w474-h500/sordo.png)
+![](https://1.bp.blogspot.com/-U6m-587jtyk/Xvwhw4_ZBUI/AAAAAAAAAJE/Sh_esYSvx8oGuXkWzGlxFvs-dFL0hkK4ACK4BGAsYHg/w391-h500/15.jpg)
+
+![](https://1.bp.blogspot.com/-J_T0BRAXazU/XvwgcmVtsCI/AAAAAAAAAIA/JscePT59-DIc3oSHIbfLs_cmuKAlg4RgQCK4BGAsYHg/s536/13.jpg)
+
+![](https://1.bp.blogspot.com/-GahjVNVdAB8/Xvwg1MzYOLI/AAAAAAAAAIg/eImRlou53bId56uziY8m2JZjXwZpg6PVwCK4BGAsYHg/s523/12.jpg)
+
+![](https://1.bp.blogspot.com/-hF6sKESJ2p4/XvwgIg5egJI/AAAAAAAAAHs/d-2VbcRWobM-CM3Qdt6hrSer4XkUaUFJQCK4BGAsYHg/w388-h500/14.jpg)
 ## Tablero de vision del producto
 <table>
         <tr>
