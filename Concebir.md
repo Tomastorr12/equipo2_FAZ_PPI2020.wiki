@@ -62,9 +62,9 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
                 <b>Personas ciegas</b> 
                 <br> usuario a quien le interesa comunicarce con un sordomudo o una persona sin discapacidades comunicativas 
                 <br>  
-<br>
-
+                <br>
                 <b>Personas sordas</b>
+                
                 <br> 
                 Usuario a quien le interesa comunicarse con un ciego o una persona sin discapacidades comunicativas
                 </td>
