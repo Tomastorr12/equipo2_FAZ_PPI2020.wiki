@@ -94,6 +94,6 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
                 Facilita la comunicacion entre personas con discapacidades comunicativas y personas del comun 
                 <br>
                 <br>
-                Ampliar los conocimientos linguisticos de las personas siin discapacidades comunicativas</td>
+                Ampliar los conocimientos linguisticos de las personas sin discapacidades comunicativas</td>
             </tr>
     </table>
