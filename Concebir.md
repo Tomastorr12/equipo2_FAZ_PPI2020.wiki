@@ -62,6 +62,8 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
                 <b>Personas ciegas</b> 
                 <br> usuario a quien le interesa comunicarce con un sordomudo o una persona sin discapacidades comunicativas 
                 <br>  
+<br>
+
                 <b>Personas sordas</b>
                 <br> 
                 Usuario a quien le interesa comunicarse con un ciego o una persona sin discapacidades comunicativas
@@ -79,7 +81,7 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
                 Permitir que un usuario ciego se comunique con otra persona escribiendo todo lo que el hable
                 <br>
                 <br>
-                Permitirque un usuario sordomudo se comunique con otra persona reproduciendo por audio todo lo que el escriba
+                Permitir que un usuario sordomudo se comunique con otra persona reproduciendo por audio todo lo que el escriba
                 <br>
                 <br>
                 Permitir a un Usuario sin discapacidades escoger entre que interfaz utilizar para comunicarse con una persona del comun
