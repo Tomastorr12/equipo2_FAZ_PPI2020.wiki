@@ -85,6 +85,7 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
                 <br>
                 Permitir a un Usuario sin discapacidades escoger entre que interfaz utilizar para comunicarse con una persona del comun
                 <br>
+                <br>
                 enseñar lenguaje de señas a un usuario sin discapacidades
                 </td>
                 <td><h2>Beneficios</h2>
