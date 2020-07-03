@@ -66,6 +66,11 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
                 <b>Personas sordas</b>
                 <br> 
                 Usuario a quien le interesa comunicarse con un ciego o una persona sin discapacidades comunicativas
+                <br>
+                <br>  
+                <b>Personas sin discapacidades comunicativas</b>
+                <br>
+                Usuario a quien le interesa comunicarse con un ciego o un sordomudo, ademas, es el usuario que desea aprender lenguaje de señas
                 </td>
                 <td><h2> Necesidades</h2>
                 <br>
