@@ -102,5 +102,5 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
                 Ampliar los conocimientos linguisticos de las personas sin discapacidades comunicativas</td>
             </tr>
     </table>
-
+## validacion de usuarios
 ![](https://1.bp.blogspot.com/-UeNkSXpzh7U/Xxe5fNwsTVI/AAAAAAAAAFE/kipTUcMQW7UpiH0osNoOqb8rOL_3Sab5wCLcBGAsYHQ/w625-h326/Validacion.png)
