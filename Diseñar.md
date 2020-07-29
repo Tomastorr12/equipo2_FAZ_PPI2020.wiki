@@ -5,6 +5,7 @@
 https://marvelapp.com/prototype/6jdghha/screen/66958714
 
 ## Validación de los usuarios
+![](https://1.bp.blogspot.com/-UeNkSXpzh7U/Xxe5fNwsTVI/AAAAAAAAAFE/kipTUcMQW7UpiH0osNoOqb8rOL_3Sab5wCLcBGAsYHQ/w625-h326/Validacion.png)
 
 
 ##  Descripción de los interesados
