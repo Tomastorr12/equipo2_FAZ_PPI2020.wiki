@@ -1,5 +1,5 @@
 # Diseñar
-##  Descripcion de los interesados
+##  Descripción de los interesados
  **Persona sordomuda:** Este público en específico estaría interesado en la
 herramienta ya que no todas las personas conocen el lenguaje de señas y se les
 dificulta comunicarse.
@@ -12,7 +12,7 @@ caso mayor es decir en la comunicación con una persona sordo-muda.
 **Personas sin discapacidades comunicativas:** Esta persona estaría aún más interesada para poder
 comunicarse con alguna persona ya sea sordo muda o ciega y aprender un poco del lenguaje de señas.
 
-## Tablero de vision del producto
+## Tablero de visión del producto
  <table>
         <tr>
             <td colspan=4><h2>Vision</h2>
@@ -24,7 +24,7 @@ comunicarse con alguna persona ya sea sordo muda o ciega y aprender un poco del 
                 <br>
                 <br>
                 <b>Personas ciegas</b> 
-                <br> usuario a quien le interesa comunicarce con un sordomudo o una persona sin discapacidades comunicativas 
+                <br> usuario a quien le interesa comunicarse con un sordomudo o una persona sin discapacidades comunicativas 
                 <br>  
                 <br>
                 <b>Personas sordas</b>
@@ -43,7 +43,7 @@ comunicarse con alguna persona ya sea sordo muda o ciega y aprender un poco del 
                 <br>
                 <br>
                 Enseñar apropiadamente el lenguaje de señas a personas que no sufren ningun tipo de discapacidad</td>
-                <td><h2>Caracteristicas del producto</h2>
+                <td><h2>Características del producto</h2>
                 <br>
                 <br>
                 Permitir que un usuario ciego se comunique con otra persona escribiendo todo lo que el hable
@@ -52,7 +52,7 @@ comunicarse con alguna persona ya sea sordo muda o ciega y aprender un poco del 
                 Permitir que un usuario sordomudo se comunique con otra persona reproduciendo por audio todo lo que el escriba
                 <br>
                 <br>
-                Permitir a un Usuario sin discapacidades escoger entre que interfaz utilizar para comunicarse con una persona del comun
+                Permitir a un Usuario sin discapacidades escoger entre que interfaz utilizar para comunicarse con una persona del común
                 <br>
                 <br>
                 enseñar lenguaje de señas a un usuario sin discapacidades
@@ -60,10 +60,10 @@ comunicarse con alguna persona ya sea sordo muda o ciega y aprender un poco del 
                 <td><h2>Beneficios</h2>
                 <br>
                 <br>
-                Facilita la comunicacion entre personas con discapacidades comunicativas y personas del comun 
+                Facilita la comunicación entre personas con discapacidades comunicativas y personas del común 
                 <br>
                 <br>
-                Ampliar los conocimientos linguisticos de las personas sin discapacidades comunicativas</td>
+                Ampliar los conocimientos lingüísticos de las personas sin discapacidades comunicativas</td>
             </tr>
     </table>
 
@@ -79,7 +79,7 @@ comunicarse con alguna persona ya sea sordo muda o ciega y aprender un poco del 
  
 https://marvelapp.com/prototype/6jdghha/screen/66958714
 
-## Criterios de aceptacion
+## Criterios de aceptación
 <p>-Dado que un usuario del común Y un usuario sordomudo o ciego han
 seleccionado el tipo de comunidad a la que pertenecen CUANDO el primer visitante
 seleccione su comunidad ENTONCES irá a la pantalla de la comunidad a la que
