@@ -1,9 +1,78 @@
 # Diseñar
-**PROTOTIPO**
+##  Descripcion de los interesados
+ **Persona sordomuda:** Este público en específico estaría interesado en la
+herramienta ya que no todas las personas conocen el lenguaje de señas y se les
+dificulta comunicarse.
+<br>
+<br>
+**Persona ciega:** Esta persona estaría interesada en utilizar esta herramienta para un
+caso mayor es decir en la comunicación con una persona sordo-muda.
+<br>
+<br>
+**Personas sin discapacidades comunicativas:** Esta persona estaría aún más interesada para poder
+comunicarse con alguna persona ya sea sordo muda o ciega y aprender un poco del lenguaje de señas.
+
+## Tablero de vision del producto
+ <table>
+        <tr>
+            <td colspan=4><h2>Vision</h2>
+                Es un servicio para personas con dificultades comunicativas como lo son las personas ciegas y sordomudas y a su vez con personas sin ninguna discapacidas que deseen comunicarse entre ellas para así entablar una comunicación sin necesidad de tener algún conocimiento previo del tipo de lenguaje por el cual la otra persona se este comunicando. Se llama Dos + 1 y es una aplicación web que permitirá la comunicación entre personas con discapacidades comunicativas y ciudadanos sin estás por medio de un novedoso sistema en el que la personas escogerá el tipo de comunidad a la que pertenece y dependiendo de cual sea su selección el sistema reproducirá por audio todo lo que la persona escriba o escribirá todo lo que la persona haya dicho por medio del micrófono de su celular. ademas, la aplicación contara con una opción de lenguaje de señas para las personas sin discapacidades que deseen aprender este modo de comunicarse.
+            </td>
+        </tr>
+            <tr>
+                <td><h2>Interesados</h2>
+                <br>
+                <br>
+                <b>Personas ciegas</b> 
+                <br> usuario a quien le interesa comunicarce con un sordomudo o una persona sin discapacidades comunicativas 
+                <br>  
+                <br>
+                <b>Personas sordas</b>
+                <br> 
+                Usuario a quien le interesa comunicarse con un ciego o una persona sin discapacidades comunicativas
+                <br>
+                <br>  
+                <b>Personas sin discapacidades comunicativas</b>
+                <br>
+                Usuario a quien le interesa comunicarse con un ciego o un sordomudo, ademas, es el usuario que desea aprender lenguaje de señas
+                </td>
+                <td><h2> Necesidades</h2>
+                <br>
+                <br>
+                ser un puente comunicativo entre personas ciegas, sordomudas y personas del comun
+                <br>
+                <br>
+                Enseñar apropiadamente el lenguaje de señas a personas que no sufren ningun tipo de discapacidad</td>
+                <td><h2>Caracteristicas del producto</h2>
+                <br>
+                <br>
+                Permitir que un usuario ciego se comunique con otra persona escribiendo todo lo que el hable
+                <br>
+                <br>
+                Permitir que un usuario sordomudo se comunique con otra persona reproduciendo por audio todo lo que el escriba
+                <br>
+                <br>
+                Permitir a un Usuario sin discapacidades escoger entre que interfaz utilizar para comunicarse con una persona del comun
+                <br>
+                <br>
+                enseñar lenguaje de señas a un usuario sin discapacidades
+                </td>
+                <td><h2>Beneficios</h2>
+                <br>
+                <br>
+                Facilita la comunicacion entre personas con discapacidades comunicativas y personas del comun 
+                <br>
+                <br>
+                Ampliar los conocimientos linguisticos de las personas sin discapacidades comunicativas</td>
+            </tr>
+    </table>
+
+
+## Prototipo
  
 https://marvelapp.com/prototype/6jdghha/screen/66958714
 
-**CRITERIOS DE ACEPTACIÓN**
+## Criterios de aceptacion
 <p>-Dado que un usuario del común Y un usuario sordomudo o ciego han
 seleccionado el tipo de comunidad a la que pertenecen CUANDO el primer visitante
 seleccione su comunidad ENTONCES irá a la pantalla de la comunidad a la que
@@ -29,6 +98,6 @@ aplicación ENTONCES seleccione la interfaz de aprendizaje de lenguaje de señas
 
 ![](https://lh3.googleusercontent.com/u2wZdbHUQZFg-lHZZqg1wWY1d9CL-lXwuPuWqGenWC-H2pMSS-xaiF_8d0kMm8LC6WAiGqpwiUS3GFHpCxJ0WuR9k0sKK4TdYtdmEQ9FpkRj6YlslYEu8iio1iajGCHJlgGFj90)
 
-**MAPA DE HISTORIA DE USUARIOS**
+## Mapa de historias de usuarios
 
 ![](https://1.bp.blogspot.com/-aK3ZeQ-rkkQ/XyC8e4yR4tI/AAAAAAAAAMI/jNicDt_lwjA46opbhtrFZOToX7FGOD2IgCLcBGAsYHQ/w500-h311/HDS.png)
