@@ -67,6 +67,13 @@ comunicarse con alguna persona ya sea sordo muda o ciega y aprender un poco del 
             </tr>
     </table>
 
+##Historia de usuarios 
+
+-Como una persona sin discapacidad, quiero comunicarme con una persona con discapacidades comunicativas para poder entablar una conversación y poder comunicarme con este tipo de personas.
+-Como una persona sordo-muda quiero que todo lo que escriba se reproduzca por audios para entablar una conversación con una persona del común o una persona ciega.
+-Como una persona ciega quiero que todo lo que diga por audio se escriba para entablar una una conversación con una persona sordo-muda o una persona del común.
+-Como una persona del común quiero tener la opción de escoger que tipo de interfaz usar para entablar una conversación con personas con discapacidades comunicativas.
+-Como una persona del común  quiero tener la opción de  aprender lenguaje de señas para entablar una conversación con una persona sordomuda.
 
 ## Prototipo
  
