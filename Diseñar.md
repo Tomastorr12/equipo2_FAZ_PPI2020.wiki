@@ -1,4 +1,12 @@
 # Diseñar
+
+## Prototipo
+ 
+https://marvelapp.com/prototype/6jdghha/screen/66958714
+
+## Validación de los usuarios
+
+
 ##  Descripción de los interesados
  **Persona sordomuda:** Este público en específico estaría interesado en la
 herramienta ya que no todas las personas conocen el lenguaje de señas y se les
@@ -75,9 +83,6 @@ comunicarse con alguna persona ya sea sordo muda o ciega y aprender un poco del 
 -Como una persona del común quiero tener la opción de escoger que tipo de interfaz usar para entablar una conversación con personas con discapacidades comunicativas.
 -Como una persona del común  quiero tener la opción de  aprender lenguaje de señas para entablar una conversación con una persona sordomuda.
 
-## Prototipo
- 
-https://marvelapp.com/prototype/6jdghha/screen/66958714
 
 ## Criterios de aceptación
 <p>-Dado que un usuario del común Y un usuario sordomudo o ciego han
