@@ -117,4 +117,4 @@ aplicación ENTONCES seleccione la interfaz de aprendizaje de lenguaje de señas
 
 ## Mapa de historias de usuarios
 
-![](https://1.bp.blogspot.com/-aK3ZeQ-rkkQ/XyC8e4yR4tI/AAAAAAAAAMI/jNicDt_lwjA46opbhtrFZOToX7FGOD2IgCLcBGAsYHQ/w500-h311/HDS.png)
+![](https://1.bp.blogspot.com/-54NCc1Jf9P0/XyxqU934H7I/AAAAAAAAAGY/VbcGYUF9ZqAlsecu9qC5R89J9qwdWVUbQCLcBGAsYHQ/w1250-h366/Capture.JPG)
