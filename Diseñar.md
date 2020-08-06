@@ -90,29 +90,7 @@ comunicarse con alguna persona ya sea sordo muda o ciega y aprender un poco del 
 
 
 ## Criterios de aceptación
-<p>-Dado que un usuario del común Y un usuario sordomudo o ciego han
-seleccionado el tipo de comunidad a la que pertenecen CUANDO el primer visitante
-seleccione su comunidad ENTONCES irá a la pantalla de la comunidad a la que
-pertenece.
-
--Dado que un usuario sordomudo Y un usuario ciego o persona del común han
-seleccionado el tipo de comunidad a la que pertenecen CUANDO el primer visitante
-seleccione su comunidad ENTONCES irá a la pantalla de la comunidad a la que
-pertenece.
-
--Dado que un usuario ciego Y un usuario sordomudo o una persona del común
-han seleccionado el tipo de comunidad a la que pertenecen CUANDO el primer
-visitante seleccione su comunidad ENTONCES irá a la pantalla de la comunidad a
-la que pertenece.
-
--Dado que la persona del común ingrese a la aplicación Y seleccione el tipo de
-interfaz CUANDO entable una conversación ENTONCES tener la posibilidad de
-elegir si quiere hablar o escribir.
-
--Dado que una persona del común quiera entablar una conversación con una
-persona sordomuda Y quiera aprender lenguaje de señas CUANDO esté en la
-aplicación ENTONCES seleccione la interfaz de aprendizaje de lenguaje de señas.</p>
-
+![](https://1.bp.blogspot.com/-AgAz4BQweZ8/Xyxr4LutsNI/AAAAAAAAAGk/uSsfpZ4v6EM1uA1oXBN6GgAyrk73oqM_ACLcBGAsYHQ/w1099-h1250/Capture.JPG)
 ![](https://lh3.googleusercontent.com/u2wZdbHUQZFg-lHZZqg1wWY1d9CL-lXwuPuWqGenWC-H2pMSS-xaiF_8d0kMm8LC6WAiGqpwiUS3GFHpCxJ0WuR9k0sKK4TdYtdmEQ9FpkRj6YlslYEu8iio1iajGCHJlgGFj90)
 
 ## Mapa de historias de usuarios
