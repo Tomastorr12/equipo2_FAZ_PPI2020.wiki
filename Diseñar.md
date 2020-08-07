@@ -9,8 +9,7 @@ https://marvelapp.com/prototype/6jdghha/screen/66958714
 https://marvelapp.com/79g67f8
 
 ## Validación de los usuarios
-![](https://1.bp.blogspot.com/-UeNkSXpzh7U/Xxe5fNwsTVI/AAAAAAAAAFE/kipTUcMQW7UpiH0osNoOqb8rOL_3Sab5wCLcBGAsYHQ/w625-h326/Validacion.png)
-
+![](https://1.bp.blogspot.com/-EWFpLQgwe8Q/XyzQMU3YVxI/AAAAAAAAAHI/woCC_dGAzxAgkpnuU6pT87A6TuNe4h3GQCLcBGAsYHQ/w640-h320/WhatsApp%2BImage%2B2020-08-06%2Bat%2B10.51.45%2BPM.jpeg)
 
 ##  Descripción de los interesados
  **Persona sordomuda:** Este público en específico estaría interesado en la
