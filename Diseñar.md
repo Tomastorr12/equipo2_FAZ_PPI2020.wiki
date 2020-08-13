@@ -1,12 +1,13 @@
 # Diseñar
 
-## Prototipo de baja fidelidad 
+## Prototipo de mediana fidelidad 
  
-https://marvelapp.com/prototype/79g67f8/screen/71776543
+https://marvelapp.com/79g67f8
+
 
 ## Prototipo de alta fidelidad 
+https://marvelapp.com/prototype/79g67f8/screen/71776543
 
-https://marvelapp.com/79g67f8
 
 ## Validación de los usuarios
 ![](https://1.bp.blogspot.com/-EWFpLQgwe8Q/XyzQMU3YVxI/AAAAAAAAAHI/woCC_dGAzxAgkpnuU6pT87A6TuNe4h3GQCLcBGAsYHQ/w640-h320/WhatsApp%2BImage%2B2020-08-06%2Bat%2B10.51.45%2BPM.jpeg)
