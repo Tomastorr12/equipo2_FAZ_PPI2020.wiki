@@ -2,8 +2,7 @@
 
 ## Prototipo de mediana fidelidad 
  
-https://marvelapp.com/79g67f8
-
+https://marvelapp.com/prototype/6jdghha/screen/69244845
 
 ## Prototipo de alta fidelidad 
 https://marvelapp.com/prototype/79g67f8/screen/71776543
