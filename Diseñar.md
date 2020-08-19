@@ -14,6 +14,7 @@ https://marvelapp.com/prototype/79g67f8/screen/71776543
 ## Historia de Usuarios y Criterios de Aceptación 
 PRIMERA HISTORIA DE USUARIO.
 -COMO usuario no registrado NECESITO registrarme en la aplicación PARA ser reconocido y poder hacer uno de ella.
+
 CRITERIOS DE ACEPTACIÓN
 
 Escenario 1: DADO que el usuario haya ingresado sus datos y estos sean válidos, CUANDO el usuario le de registrar, ENTONCES los datos del usuario se guardan en la base de datos de la aplicación.
@@ -26,28 +27,45 @@ Escenario 4: DADO que el usuario haya ingresado sus datos, CUANDO el usuario le 
 
 SEGUNDA HISTORIA DE USUARIO.
 -COMO usuario ya registrado quiero que al ingresar mis datos en la aplicación me permita iniciar sección.
+
 CRITERIO DE ACEPTACIÓN
+
 Escenario 1: DADO que el usuario ingrese los datos y estos ya estén almacenados en la base de datos de la aplicación, CUANDO el usuario presione iniciar sección ENTONCES este lo dejara ingresar a la aplicación.
+
 TERCERA HISTORIA DE USUARIO.
 -COMO usuario  registrado NECESITO escoger el público con el que me voy a comunicar.
+
 CRITERIO DE ACEPTACIÓN
 Escenario 1: DADO que el usuario haya ingresado sus datos a la aplicación, y CUANDO inicie sección, ENTONCES la aplicación le permitirá elegir con quien se quiere comunicar.
+
 Escenario 2: DATO que el usuario haya ingresado sus datos a la aplicación, y CUANDO inicie sección, ENTONCES la aplicación le permitirá elegir con quien se quiere comunicar  o aprender lenguaje de señas.
+
 CUARTA HISTORIA DE USUARIO.
+
 -COMO usuario sordo mudo que ya inicio sección en la aplicación NECESITO comunicarme con una persona ciega o sin discapacidad comunicativa.
 CRITERIO DE ACEPTACIÓN
+
 Escenario 1: DADO que ya haya iniciado sección y CUANDO haya elegido con quien comunicarse, ENTONCES todo lo que se escriba se reproducirá por audio. 
+
 Escenario 2: DADO que ya haya iniciado sección y CUANDO haya elegido con quien comunicarse, ENTONCES todo lo que se escriba se reproducirá por audio o por texto.  
+
 QUINTA  HISTORIA DE USUARIO.
+
 - COMO usuario ciego que ya inicio sección en la aplicación NECESITO comunicarme con una persona sordo muda.
+
 CRITERIO DE ACEPTACIÓN
+
 Escenario 1: DADO que ya haya ingresado mis datos y CUANDO inicie sección, ENTONCES todo lo que se hable se pueda reproducir en texto.
 SEXTA  HISTORIA DE USUARIO.
-- COMO usuario  sin ninguna discapacidad comunicativa que ya inicio sección en la aplicación NECESITO comunicarme con una persona sordo muda o aprender lenguaje de señas 
+
+- COMO usuario  sin ninguna discapacidad comunicativa que ya inicio sección en la aplicación NECESITO comunicarme con una persona sordo muda o aprender lenguaje de señas.
+
 CRITERIO DE ACEPTACIÓN
 Escenario 1: DADO que ya haya ingresado mis datos y CUANDO inicie sección, ENTONCES todo lo que se hable se pueda reproducir en texto.
+
 Escenario 2: DADO que ya haya iniciado sección y CUANDO haya elegido aprender lenguaje de señas, ENTONCES la aplicación la llevara a la sección donde se identifique cada letra del abecedario con una explicación.
-Escenario 3: DADO que ya haya iniciado sección y CUANDO haya elegido aprender lenguaje de señas, ENTONCES la aplicación la llevara a un la sección donde se identifique un link que la llevara a YouTube donde podrá ver videos de lenguaje de señas.
+
+Escenario 3: DADO que ya haya iniciado sección y CUANDO haya elegido aprender lenguaje de señas, ENTONCES la aplicación la llevara a un la sección donde se identifique un link que la llevara a YouTube donde podrá ver vídeos de lenguaje de señas.
 
 
 ## Mapa de historias de usuarios
