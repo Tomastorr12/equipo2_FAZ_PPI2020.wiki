@@ -81,3 +81,7 @@ Escenario 3: DADO que ya haya iniciado sección y CUANDO haya elegido aprender l
 ## Mapa de historias de usuarios
 
 ![](https://1.bp.blogspot.com/-54NCc1Jf9P0/XyxqU934H7I/AAAAAAAAAGY/VbcGYUF9ZqAlsecu9qC5R89J9qwdWVUbQCLcBGAsYHQ/w1250-h366/Capture.JPG)
+## flujo de tareas
+![](https://1.bp.blogspot.com/-fyPuFTbZYyg/Xz1M7v684II/AAAAAAAAAHI/2iuFv82u8MU8pp26cXSyD9LaJIHA5sh4ACLcBGAsYHQ/w1250-h564/Flujo%2Bde%2Btareas.JPG)
+## cuadro de objetos
+![](https://1.bp.blogspot.com/-KLN2Zjp-qPw/Xz1NDRXF0MI/AAAAAAAAAHM/lgVwJPCjStUQCjAieEi4VFXr-wnjpNhlACLcBGAsYHQ/w1250-h431/cuadro%2Bde%2Bobjetos.JPG)
