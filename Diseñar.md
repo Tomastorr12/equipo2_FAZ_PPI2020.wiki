@@ -51,7 +51,7 @@ Escenario 2: DADO que ya haya iniciado sección y CUANDO haya elegido con quien 
 
 QUINTA  HISTORIA DE USUARIO.
 
-- COMO usuario ciego que ya inicio sección en la aplicación NECESITO comunicarme con una persona sordo muda.
+-COMO usuario ciego que ya inicio sección en la aplicación NECESITO comunicarme con una persona sordo muda.
 
 CRITERIO DE ACEPTACIÓN
 
@@ -59,7 +59,7 @@ Escenario 1: DADO que ya haya ingresado mis datos y CUANDO inicie sección, ENTO
 
 SEXTA  HISTORIA DE USUARIO.
 
-- COMO usuario  sin ninguna discapacidad comunicativa que ya inicio sección en la aplicación NECESITO comunicarme con una persona sordo muda o aprender lenguaje de señas.
+-COMO usuario  sin ninguna discapacidad comunicativa que ya inicio sección en la aplicación NECESITO comunicarme con una persona sordo muda o aprender lenguaje de señas.
 
 CRITERIO DE ACEPTACIÓN
 Escenario 1: DADO que ya haya ingresado mis datos y CUANDO inicie sección, ENTONCES todo lo que se hable se pueda reproducir en texto.
