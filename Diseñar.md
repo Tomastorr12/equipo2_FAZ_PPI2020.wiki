@@ -12,21 +12,43 @@ https://marvelapp.com/prototype/79g67f8/screen/71776543
 ![](https://1.bp.blogspot.com/-EWFpLQgwe8Q/XyzQMU3YVxI/AAAAAAAAAHI/woCC_dGAzxAgkpnuU6pT87A6TuNe4h3GQCLcBGAsYHQ/w640-h320/WhatsApp%2BImage%2B2020-08-06%2Bat%2B10.51.45%2BPM.jpeg)
 
 ## Historia de Usuarios y Criterios de Aceptación 
+PRIMERA HISTORIA DE USUARIO.
+-COMO usuario no registrado NECESITO registrarme en la aplicación PARA ser reconocido y poder hacer uno de ella.
+CRITERIOS DE ACEPTACIÓN
+Escenario 1: DADO que el usuario haya ingresado sus datos y estos sean válidos, CUANDO el usuario le de registrar, ENTONCES los datos del usuario se guardan en la base de datos de la aplicación.
+Escenario 2: DADO que el usuario haya ingresado sus datos y estos sean válidos, y estén almacenados en la base de datos, CUANDO el usuario le de registrar y los datos que ingreso no sean válidos ENTONCES aparecerá una equis indicando que los datos no son válidos.
+Escenario 3: DADO que el usuario haya ingresado sus datos y estos sean válidos, y estén almacenados en la base de datos de la aplicación, CUANDO presione el botón de registrar saldrá un aviso indicando que los datos ya han sido usados ENTONCES deben de ser cambiados.
+Escenario 4: DADO que el usuario haya ingresado sus datos, CUANDO el usuario le dé al botón de registrar pero aún le faltan campos por llevar, ENTONCES se le pondrán esos campos de color rojo y aun no podrá pasar a la siguiente sección.
+SEGUNDA HISTORIA DE USUARIO.
+-COMO usuario ya registrado quiero que al ingresar mis datos en la aplicación me permita iniciar sección.
+CRITERIO DE ACEPTACIÓN
+Escenario 1: DADO que el usuario ingrese los datos y estos ya estén almacenados en la base de datos de la aplicación, CUANDO el usuario presione iniciar sección
+ENTONCES este lo dejara ingresar a la aplicación.
 
--Como una persona sin discapacidad, quiero comunicarme con una persona con discapacidades comunicativas para poder entablar una conversación y poder comunicarme con este tipo de personas.
-
--Como una persona sordo-muda quiero que todo lo que escriba se reproduzca por audios para entablar una conversación con una persona del común o una persona ciega.
-
--Como una persona ciega quiero que todo lo que diga por audio se escriba para entablar una una conversación con una persona sordo-muda o una persona del común.
-
--Como una persona del común quiero tener la opción de escoger que tipo de interfaz usar para entablar una conversación con personas con discapacidades comunicativas.
-
--Como una persona del común  quiero tener la opción de  aprender lenguaje de señas para entablar una conversación con una persona sordomuda.
 
 
-## Criterios de aceptación
-![](https://1.bp.blogspot.com/-AgAz4BQweZ8/Xyxr4LutsNI/AAAAAAAAAGk/uSsfpZ4v6EM1uA1oXBN6GgAyrk73oqM_ACLcBGAsYHQ/w1099-h1250/Capture.JPG)
-![](https://lh3.googleusercontent.com/u2wZdbHUQZFg-lHZZqg1wWY1d9CL-lXwuPuWqGenWC-H2pMSS-xaiF_8d0kMm8LC6WAiGqpwiUS3GFHpCxJ0WuR9k0sKK4TdYtdmEQ9FpkRj6YlslYEu8iio1iajGCHJlgGFj90)
+TERCERA HISTORIA DE USUARIO.
+-COMO usuario  registrado NECESITO escoger el público con el que me voy a comunicar.
+CRITERIO DE ACEPTACIÓN
+Escenario 1: DADO que el usuario haya ingresado sus datos a la aplicación, y CUANDO inicie sección, ENTONCES la aplicación le permitirá elegir con quien se quiere comunicar.
+Escenario 2: DATO que el usuario haya ingresado sus datos a la aplicación, y CUANDO inicie sección, ENTONCES la aplicación le permitirá elegir con quien se quiere comunicar  o aprender lenguaje de señas.
+
+CUARTA HISTORIA DE USUARIO.
+-COMO usuario sordo mudo que ya inicio sección en la aplicación NECESITO comunicarme con una persona ciega o sin discapacidad comunicativa.
+CRITERIO DE ACEPTACIÓN
+Escenario 1: DADO que ya haya iniciado sección y CUANDO haya elegido con quien comunicarse, ENTONCES todo lo que se escriba se reproducirá por audio. 
+Escenario 2: DADO que ya haya iniciado sección y CUANDO haya elegido con quien comunicarse, ENTONCES todo lo que se escriba se reproducirá por audio o por texto.  
+QUINTA  HISTORIA DE USUARIO.
+- COMO usuario ciego que ya inicio sección en la aplicación NECESITO comunicarme con una persona sordo muda.
+CRITERIO DE ACEPTACIÓN
+Escenario 1: DADO que ya haya ingresado mis datos y CUANDO inicie sección, ENTONCES todo lo que se hable se pueda reproducir en texto.
+SEXTA  HISTORIA DE USUARIO.
+- COMO usuario  sin ninguna discapacidad comunicativa que ya inicio sección en la aplicación NECESITO comunicarme con una persona sordo muda o aprender lenguaje de señas 
+CRITERIO DE ACEPTACIÓN
+Escenario 1: DADO que ya haya ingresado mis datos y CUANDO inicie sección, ENTONCES todo lo que se hable se pueda reproducir en texto.
+Escenario 2: DADO que ya haya iniciado sección y CUANDO haya elegido aprender lenguaje de señas, ENTONCES la aplicación la llevara a la sección donde se identifique cada letra del abecedario con una explicación.
+Escenario 3: DADO que ya haya iniciado sección y CUANDO haya elegido aprender lenguaje de señas, ENTONCES la aplicación la llevara a un la sección donde se identifique un link que la llevara a YouTube donde podrá ver videos de lenguaje de señas.
+
 
 ## Mapa de historias de usuarios
 
