@@ -56,6 +56,7 @@ QUINTA  HISTORIA DE USUARIO.
 CRITERIO DE ACEPTACIÓN
 
 Escenario 1: DADO que ya haya ingresado mis datos y CUANDO inicie sección, ENTONCES todo lo que se hable se pueda reproducir en texto.
+
 SEXTA  HISTORIA DE USUARIO.
 
 - COMO usuario  sin ninguna discapacidad comunicativa que ya inicio sección en la aplicación NECESITO comunicarme con una persona sordo muda o aprender lenguaje de señas.
