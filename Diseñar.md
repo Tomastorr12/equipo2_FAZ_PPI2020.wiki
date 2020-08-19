@@ -12,7 +12,8 @@ https://marvelapp.com/prototype/79g67f8/screen/71776543
 ![](https://1.bp.blogspot.com/-EWFpLQgwe8Q/XyzQMU3YVxI/AAAAAAAAAHI/woCC_dGAzxAgkpnuU6pT87A6TuNe4h3GQCLcBGAsYHQ/w640-h320/WhatsApp%2BImage%2B2020-08-06%2Bat%2B10.51.45%2BPM.jpeg)
 
 ## Historia de Usuarios y Criterios de Aceptación 
-PRIMERA HISTORIA DE USUARIO.
+
+## PRIMERA HISTORIA DE USUARIO.
 -COMO usuario no registrado NECESITO registrarme en la aplicación PARA ser reconocido y poder hacer uno de ella.
 
 ## CRITERIOS DE ACEPTACIÓN
@@ -25,14 +26,14 @@ Escenario 3: DADO que el usuario haya ingresado sus datos y estos sean válidos,
 
 Escenario 4: DADO que el usuario haya ingresado sus datos, CUANDO el usuario le dé al botón de registrar pero aún le faltan campos por llevar, ENTONCES se le pondrán esos campos de color rojo y aun no podrá pasar a la siguiente sección.
 
-SEGUNDA HISTORIA DE USUARIO.
+## SEGUNDA HISTORIA DE USUARIO.
 -COMO usuario ya registrado quiero que al ingresar mis datos en la aplicación me permita iniciar sección.
 
 ## CRITERIO DE ACEPTACIÓN
 
 Escenario 1: DADO que el usuario ingrese los datos y estos ya estén almacenados en la base de datos de la aplicación, CUANDO el usuario presione iniciar sección ENTONCES este lo dejara ingresar a la aplicación.
 
-TERCERA HISTORIA DE USUARIO.
+## TERCERA HISTORIA DE USUARIO.
 -COMO usuario  registrado NECESITO escoger el público con el que me voy a comunicar.
 
 ## CRITERIO DE ACEPTACIÓN
@@ -40,16 +41,16 @@ Escenario 1: DADO que el usuario haya ingresado sus datos a la aplicación, y CU
 
 Escenario 2: DATO que el usuario haya ingresado sus datos a la aplicación, y CUANDO inicie sección, ENTONCES la aplicación le permitirá elegir con quien se quiere comunicar  o aprender lenguaje de señas.
 
-CUARTA HISTORIA DE USUARIO.
+## CUARTA HISTORIA DE USUARIO.
 
 -COMO usuario sordo mudo que ya inicio sección en la aplicación NECESITO comunicarme con una persona ciega o sin discapacidad comunicativa.
-CRITERIO DE ACEPTACIÓN
 
+## CRITERIO DE ACEPTACIÓN
 Escenario 1: DADO que ya haya iniciado sección y CUANDO haya elegido con quien comunicarse, ENTONCES todo lo que se escriba se reproducirá por audio. 
 
 Escenario 2: DADO que ya haya iniciado sección y CUANDO haya elegido con quien comunicarse, ENTONCES todo lo que se escriba se reproducirá por audio o por texto.  
 
-QUINTA  HISTORIA DE USUARIO.
+## QUINTA  HISTORIA DE USUARIO.
 
 -COMO usuario ciego que ya inicio sección en la aplicación NECESITO comunicarme con una persona sordo muda.
 
@@ -57,7 +58,7 @@ QUINTA  HISTORIA DE USUARIO.
 
 Escenario 1: DADO que ya haya ingresado mis datos y CUANDO inicie sección, ENTONCES todo lo que se hable se pueda reproducir en texto.
 
-SEXTA  HISTORIA DE USUARIO.
+## SEXTA  HISTORIA DE USUARIO.
 
 -COMO usuario  sin ninguna discapacidad comunicativa que ya inicio sección en la aplicación NECESITO comunicarme con una persona sordo muda o aprender lenguaje de señas.
 
