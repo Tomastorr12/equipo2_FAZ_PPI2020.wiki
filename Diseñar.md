@@ -22,17 +22,12 @@ Escenario 4: DADO que el usuario haya ingresado sus datos, CUANDO el usuario le 
 SEGUNDA HISTORIA DE USUARIO.
 -COMO usuario ya registrado quiero que al ingresar mis datos en la aplicación me permita iniciar sección.
 CRITERIO DE ACEPTACIÓN
-Escenario 1: DADO que el usuario ingrese los datos y estos ya estén almacenados en la base de datos de la aplicación, CUANDO el usuario presione iniciar sección
-ENTONCES este lo dejara ingresar a la aplicación.
-
-
-
+Escenario 1: DADO que el usuario ingrese los datos y estos ya estén almacenados en la base de datos de la aplicación, CUANDO el usuario presione iniciar sección ENTONCES este lo dejara ingresar a la aplicación.
 TERCERA HISTORIA DE USUARIO.
 -COMO usuario  registrado NECESITO escoger el público con el que me voy a comunicar.
 CRITERIO DE ACEPTACIÓN
 Escenario 1: DADO que el usuario haya ingresado sus datos a la aplicación, y CUANDO inicie sección, ENTONCES la aplicación le permitirá elegir con quien se quiere comunicar.
 Escenario 2: DATO que el usuario haya ingresado sus datos a la aplicación, y CUANDO inicie sección, ENTONCES la aplicación le permitirá elegir con quien se quiere comunicar  o aprender lenguaje de señas.
-
 CUARTA HISTORIA DE USUARIO.
 -COMO usuario sordo mudo que ya inicio sección en la aplicación NECESITO comunicarme con una persona ciega o sin discapacidad comunicativa.
 CRITERIO DE ACEPTACIÓN
