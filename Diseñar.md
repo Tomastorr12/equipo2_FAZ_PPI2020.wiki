@@ -15,10 +15,15 @@ https://marvelapp.com/prototype/79g67f8/screen/71776543
 PRIMERA HISTORIA DE USUARIO.
 -COMO usuario no registrado NECESITO registrarme en la aplicación PARA ser reconocido y poder hacer uno de ella.
 CRITERIOS DE ACEPTACIÓN
+
 Escenario 1: DADO que el usuario haya ingresado sus datos y estos sean válidos, CUANDO el usuario le de registrar, ENTONCES los datos del usuario se guardan en la base de datos de la aplicación.
+
 Escenario 2: DADO que el usuario haya ingresado sus datos y estos sean válidos, y estén almacenados en la base de datos, CUANDO el usuario le de registrar y los datos que ingreso no sean válidos ENTONCES aparecerá una equis indicando que los datos no son válidos.
+
 Escenario 3: DADO que el usuario haya ingresado sus datos y estos sean válidos, y estén almacenados en la base de datos de la aplicación, CUANDO presione el botón de registrar saldrá un aviso indicando que los datos ya han sido usados ENTONCES deben de ser cambiados.
+
 Escenario 4: DADO que el usuario haya ingresado sus datos, CUANDO el usuario le dé al botón de registrar pero aún le faltan campos por llevar, ENTONCES se le pondrán esos campos de color rojo y aun no podrá pasar a la siguiente sección.
+
 SEGUNDA HISTORIA DE USUARIO.
 -COMO usuario ya registrado quiero que al ingresar mis datos en la aplicación me permita iniciar sección.
 CRITERIO DE ACEPTACIÓN
