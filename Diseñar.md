@@ -1,4 +1,4 @@
-# Diseñar
+# Dos+1
 
 ## Prototipo de mediana fidelidad 
  
