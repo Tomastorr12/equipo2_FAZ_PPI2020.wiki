@@ -1,4 +1,4 @@
-# DOS + 1
+# Dos+1
 ## Diagrama espina de pescado 
 ![](https://1.bp.blogspot.com/-TIuJ9pNF0f4/XvwBwKxwf9I/AAAAAAAAAFM/uyk1XmgbxUsFneiNsgWONO9pGLNjvq45gCK4BGAsYHg/w625-h320/espina%2B.jpeg)
 ## Misión y Visión
