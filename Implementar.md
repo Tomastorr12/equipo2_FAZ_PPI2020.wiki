@@ -51,4 +51,3 @@ Connection URI
 mysql://u249jvquxwlbqf6j:KrDpq5l5WYMq4bwodlSc@btnntwo1tjg7uzvjhiwc-mysql.services.clever-cloud.com:3306/btnntwo1tjg7uzvjhiwc
 mysql CLI
 mysql -h btnntwo1tjg7uzvjhiwc-mysql.services.clever-cloud.com -P 3306 -u u249jvquxwlbqf6j -p btnntwo1tjg7uzvjhiwc
-
