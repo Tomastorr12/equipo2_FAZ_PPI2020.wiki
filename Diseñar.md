@@ -63,19 +63,19 @@ Escenario 2: DADO que ya haya iniciado sección y CUANDO haya elegido con quien 
 **CRITERIO DE ACEPTACIÓN**
 <br>
 
-Escenario 1: DADO que ya haya ingresado mis datos y CUANDO inicie sección, ENTONCES todo lo que se hable se pueda reproducir en texto.
+Escenario 1: DADO que ya haya ingresado mis datos y CUANDO inicie sesión, ENTONCES todo lo que se hable se pueda reproducir en texto.
 
  ### SEXTA  HISTORIA DE USUARIO.
 
--COMO usuario  sin ninguna discapacidad comunicativa que ya inicio sección en la aplicación NECESITO comunicarme con una persona sordo muda o aprender lenguaje de señas.
+-COMO usuario  sin ninguna discapacidad comunicativa que ya inició sesión en la aplicación NECESITO comunicarme con una persona sordo muda o aprender lenguaje de señas.
 
 **CRITERIO DE ACEPTACIÓN**
 <br>
-Escenario 1: DADO que ya haya ingresado mis datos y CUANDO inicie sección, ENTONCES todo lo que se hable se pueda reproducir en texto.
+Escenario 1: DADO que ya haya ingresado mis datos y CUANDO inicie sesión, ENTONCES todo lo que se hable se pueda reproducir en texto.
 
-Escenario 2: DADO que ya haya iniciado sección y CUANDO haya elegido aprender lenguaje de señas, ENTONCES la aplicación la llevara a la sección donde se identifique cada letra del abecedario con una explicación.
+Escenario 2: DADO que ya haya iniciado sesión y CUANDO haya elegido aprender lenguaje de señas, ENTONCES la aplicación la llevara a la sección donde se identifique cada letra del abecedario con una explicación.
 
-Escenario 3: DADO que ya haya iniciado sección y CUANDO haya elegido aprender lenguaje de señas, ENTONCES la aplicación la llevara a un la sección donde se identifique un link que la llevara a YouTube donde podrá ver vídeos de lenguaje de señas.
+Escenario 3: DADO que ya haya iniciado sesión y CUANDO haya elegido aprender lenguaje de señas, ENTONCES la aplicación la llevara a un la sección donde se identifique un link que la llevara a YouTube donde podrá ver vídeos de lenguaje de señas.
 
 
 ## Mapa de historias de usuarios
