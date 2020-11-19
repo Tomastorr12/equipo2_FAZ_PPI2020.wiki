@@ -37,7 +37,7 @@ Llevarlo al diseño final de la aplicación.
 
 ## Declaración de la situación del problema
 <p> Según el Instituto Nacional para Sordos (INSOR) en Colombia el 1,02 por ciento de la población es sordomuda, además de esto, hay cerca de 1,14 millones de personas con discapacidad visual.
-Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no todos los ciudadanos están informados del modo de interactuar con estos. Sin omitir el hecho de que la comunicación es indispensable para nuestra vida tal y como la conocemos; es necesaria la solidaridad con estas personas y crear nuevas estrategias que sean adsequibles para cualquier individuo con el fin de  facilitar la comunicación para cualquier ciudadano
+Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no todos los ciudadanos están informados del modo de interactuar con estos. Sin omitir el hecho de que la comunicación es indispensable para nuestra vida tal y como la conocemos; es necesaria la solidaridad con estas personas y crear nuevas estrategias que sean asequibles para cualquier individuo con el fin de  facilitar la comunicación para cualquier ciudadano
 </p>
 
 ## Identificación de los interesados
@@ -52,7 +52,7 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
 <table>
         <tr>
             <td colspan=4><h2>Vision</h2>
-                Es un servicio para personas con dificultades comunicativas como lo son las personas ciegas y sordomudas y a su vez con personas sin ninguna discapacidas que deseen comunicarse entre ellas para así entablar una comunicación sin necesidad de tener algún conocimiento previo del tipo de lenguaje por el cual la otra persona se este comunicando. Se llama Dos + 1 y es una aplicación web que permitirá la comunicación entre personas con discapacidades comunicativas y ciudadanos sin estás por medio de un novedoso sistema en el que la personas escogerá el tipo de comunidad a la que pertenece y dependiendo de cual sea su selección el sistema reproducirá por audio todo lo que la persona escriba o escribirá todo lo que la persona haya dicho por medio del micrófono de su celular. ademas, la aplicación contara con una opción de lenguaje de señas para las personas sin discapacidades que deseen aprender este modo de comunicarse.
+                Es un servicio para personas con dificultades comunicativas como lo son las personas ciegas y sordomudas y a su vez con personas sin ninguna discapacidas que deseen comunicarse entre ellas para así entablar una comunicación sin necesidad de tener algún conocimiento previo del tipo de lenguaje por el cual la otra persona se este comunicando. Se llama Dos + 1 y es una aplicación web que permitirá la comunicación entre personas con discapacidades comunicativas y ciudadanos sin estás por medio de un novedoso sistema en el que la personas escogerá el tipo de comunidad a la que pertenece y dependiendo de cual sea su selección el sistema reproducirá por audio todo lo que la persona escriba o escribirá todo lo que la persona haya dicho por medio del micrófono de su celular. además, la aplicación contara con una opción de lenguaje de señas para las personas sin discapacidades que deseen aprender este modo de comunicarse.
             </td>
         </tr>
             <tr>
@@ -60,7 +60,7 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
                 <br>
                 <br>
                 <b>Personas ciegas</b> 
-                <br> usuario a quien le interesa comunicarce con un sordomudo o una persona sin discapacidades comunicativas 
+                <br> usuario a quien le interesa comunicarse con un sordomudo o una persona sin discapacidades comunicativas 
                 <br>  
                 <br>
                 <b>Personas sordas</b>
@@ -70,15 +70,15 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
                 <br>  
                 <b>Personas sin discapacidades comunicativas</b>
                 <br>
-                Usuario a quien le interesa comunicarse con un ciego o un sordomudo, ademas, es el usuario que desea aprender lenguaje de señas
+                Usuario a quien le interesa comunicarse con un ciego o un sordomudo, además, es el usuario que desea aprender lenguaje de señas
                 </td>
                 <td><h2> Necesidades</h2>
                 <br>
                 <br>
-                ser un puente comunicativo entre personas ciegas, sordomudas y personas del comun
+                ser un puente comunicativo entre personas ciegas, sordomudas y personas del común
                 <br>
                 <br>
-                Enseñar apropiadamente el lenguaje de señas a personas que no sufren ningun tipo de discapacidad</td>
+                Enseñar apropiadamente el lenguaje de señas a personas que no sufren ningún tipo de discapacidad</td>
                 <td><h2>Caracteristicas del producto</h2>
                 <br>
                 <br>
@@ -96,7 +96,7 @@ Para estas poblaciones ha sido un limitante el hecho de  comunicarse, ya que no 
                 <td><h2>Beneficios</h2>
                 <br>
                 <br>
-                Facilita la comunicacion entre personas con discapacidades comunicativas y personas del comun 
+                Facilita la comunicación entre personas con discapacidades comunicativas y personas del comun 
                 <br>
                 <br>
                 Ampliar los conocimientos linguisticos de las personas sin discapacidades comunicativas</td>
