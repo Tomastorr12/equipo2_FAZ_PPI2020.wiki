@@ -8,7 +8,7 @@
 * Bryan Barrientos Caro
 * Luisa Fernanda Mosquera Alvarez
 * Tomas Torres Zuleta
-* Mariana Ochoa Fernandez
+* Mariana Ochoa Fernández
 
 
 
